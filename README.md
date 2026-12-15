@@ -1,5 +1,5 @@
 
-# Hi, I'm Elizaveta Molibozhko! 👋
+# Hi there, I'm Elizaveta Molibozhko! 👋
 
 ### Data Analyst | SQL | Python | Pandas | Tableau | Power BI | Excel
 
