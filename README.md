@@ -74,6 +74,9 @@ My projects are available in the repositories below:
 
 
 
+
+<h3>My Stack and Tools</h3>
+
 <table>
   <tr>
     <td align="center" width="120">
@@ -93,7 +96,7 @@ My projects are available in the repositories below:
       <br>NumPy
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Matplotlib"/>
       <br>Matplotlib
     </td>
   </tr>
@@ -120,6 +123,7 @@ My projects are available in the repositories below:
     </td>
   </tr>
 </table>
+
 
 
 
