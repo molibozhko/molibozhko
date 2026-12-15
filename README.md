@@ -106,7 +106,7 @@ My projects are available in the repositories below:
   </tr>
   <tr>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="48" height="48" alt="Seaborn"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Logo-seaborn.png/960px-Logo-seaborn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"/>
       <br>Seaborn
     </td>
     <td align="center">
@@ -114,15 +114,15 @@ My projects are available in the repositories below:
       <br>Plotly
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/tableau/E97627" width="48" height="48" alt="Tableau"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tableau_image.png/960px-Tableau_image.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Tableau"/>
       <br>Tableau
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/New_Power_BI_Logo.svg/960px-New_Power_BI_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Power BI"/>
       <br>Power BI
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Excel"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Microsoft_Excel_2013-2019_logo.svg/960px-Microsoft_Excel_2013-2019_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Excel"/>
       <br>Excel
     </td>
   </tr>
