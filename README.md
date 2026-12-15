@@ -100,7 +100,7 @@ My projects are available in the repositories below:
       <br>NumPy
     </td>
     <td align="center" width="120">
-      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/960px-Python-logo-notext.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Python"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Matplotlib_icon.svg/960px-Matplotlib_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Matplotlib"/>
       <br>Matplotlib
     </td>
   </tr>
