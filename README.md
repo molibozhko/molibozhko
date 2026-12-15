@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**molibozhko/molibozhko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Elizaveta Molibozhko! 👋
 
-Here are some ideas to get you started:
+### Data Analyst | SQL | Python | Pandas | Tableau | Power BI | Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Junior Data Analyst passionate about working with data, uncovering insights, and solving business problems.
+
+### 🛠️ Technical Skills
+
+- **SQL** 
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
+- **Data Visualization:** Tableau, Power BI
+- **Other Tools:** Excel
+
+### 📊 Projects
+My projects are available in the repositories below:
+- **Exploratory Data Analysis of Amazon Products** — Python (Pandas), Power BI
+- **A/B Testing of Digital Advertising Campaigns** — Python (Pandas), Statistical Analysis, Tableau
+- **Data Warehouse Project** — SSMS (SQL Server Management Studio)
+
+### 📫 Connect with Me
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [GitHub](YOUR_GITHUB_URL)
+
+
+
+
