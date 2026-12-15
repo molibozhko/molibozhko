@@ -25,24 +25,55 @@ My projects are available in the repositories below:
 
 
 
-**Data Analysis**
-<br>
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
 
-**Data Visualization & BI**
-<br>
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+<h3>My Stack and Tools</h3>
 
-**Python Libraries**
-<br>
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="48" height="48" alt="SQL"/>
+      <br>SQL
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python"/>
+      <br>Python
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas"/>
+      <br>Pandas
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" alt="NumPy"/>
+      <br>NumPy
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="48" height="48" alt="Matplotlib"/>
+      <br>Matplotlib
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="48" height="48" alt="Seaborn"/>
+      <br>Seaborn
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="48" height="48" alt="Plotly"/>
+      <br>Plotly
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/tableau/E97627" width="48" height="48" alt="Tableau"/>
+      <br>Tableau
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI"/>
+      <br>Power BI
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Excel"/>
+      <br>Excel
+    </td>
+  </tr>
+</table>
 
 
 
