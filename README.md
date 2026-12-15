@@ -29,12 +29,13 @@ My projects are available in the repositories below:
 
 
 
+
 <h3>My Stack and Tools</h3>
 
 <table>
   <tr>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="SQL"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
       <br>SQL
     </td>
     <td align="center" width="120">
