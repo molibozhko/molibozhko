@@ -84,7 +84,7 @@ My projects are available in the repositories below:
 <table>
   <tr>
     <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="SQL"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/SQL_Image.svg/960px-SQL_Image.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="SQL"/>
       <br>SQL
     </td>
     <td align="center" width="120">
