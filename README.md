@@ -5,6 +5,10 @@
 
 I'm a Junior Data Analyst passionate about working with data, uncovering insights, and solving business problems.
 
+###  Languages :
+ 🇺🇦 Ukrainian - Native
+ en English - Upper-Intermediate
+
 ### 🛠️ My Stack and Tools
 <table>
   <tr>
