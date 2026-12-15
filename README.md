@@ -106,7 +106,7 @@ My projects are available in the repositories below:
   </tr>
   <tr>
     <td align="center">
-      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Logo-seaborn.png/960px-Logo-seaborn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Logo-seaborn.png/960px-Logo-seaborn.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"width="48" height="48" alt="Plotly"/>
       <br>Seaborn
     </td>
     <td align="center">
