@@ -19,41 +19,41 @@ I'm a Junior Data Analyst passionate about working with data, uncovering insight
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
-      <br>Python
+      <br>
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
-      <br>Pandas
+      <br>
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"/>
-      <br>NumPy
+      <br>
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Matplotlib"/>
-      <br>Matplotlib
+      <br>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
-      <br>Seaborn
+      <br>
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&amp;logo=plotly&amp;logoColor=white" alt="Plotly"/>
-      <br>Plotly
+      <br>
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=white" alt="Tableau"/>
-      <br>Tableau
+      <br>
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"/>
-      <br>Power BI
+      <br>
     </td>
     <td align="center">
       <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel"/>
-      <br>Excel
+      <br>
     </td>
   </tr>
 </table>
