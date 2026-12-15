@@ -75,50 +75,51 @@ My projects are available in the repositories below:
 
 
 
+
 <h3>My Stack and Tools</h3>
 
 <table>
   <tr>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
+      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="SQL"/>
       <br>SQL
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
+      <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python"/>
       <br>Python
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
+      <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas"/>
       <br>Pandas
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"/>
+      <img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" alt="NumPy"/>
       <br>NumPy
     </td>
     <td align="center" width="120">
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Matplotlib"/>
+      <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="48" height="48" alt="Matplotlib"/>
       <br>Matplotlib
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+      <img src="https://cdn.simpleicons.org/seaborn/4C72B0" width="48" height="48" alt="Seaborn"/>
       <br>Seaborn
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&amp;logo=plotly&amp;logoColor=white" alt="Plotly"/>
+      <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="48" height="48" alt="Plotly"/>
       <br>Plotly
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&amp;logo=tableau&amp;logoColor=white" alt="Tableau"/>
+      <img src="https://cdn.simpleicons.org/tableau/E97627" width="48" height="48" alt="Tableau"/>
       <br>Tableau
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"/>
+      <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="48" height="48" alt="Power BI"/>
       <br>Power BI
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel"/>
+      <img src="https://cdn.simpleicons.org/microsoftexcel/217346" width="48" height="48" alt="Excel"/>
       <br>Excel
     </td>
   </tr>
