@@ -15,7 +15,7 @@ I'm a Junior Data Analyst passionate about working with data, uncovering insight
   <tr>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
-      <br>SQL
+      <br>
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
