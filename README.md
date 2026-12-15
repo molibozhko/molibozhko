@@ -32,6 +32,7 @@ I'm a Junior Data Analyst passionate about working with data, uncovering insight
     </td>
     <td align="center" width="120">
       <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+ 
       <br>Matplotlib
     </td>
   </tr>
@@ -97,7 +98,7 @@ My projects are available in the repositories below:
       <br>NumPy
     </td>
     <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="48" height="48" alt="Matplotlib"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Matplotlib_logo.svg" width="48" height="48" alt="Matplotlib"/>
       <br>Matplotlib
     </td>
   </tr>
