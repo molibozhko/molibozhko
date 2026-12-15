@@ -92,7 +92,7 @@ My projects are available in the repositories below:
       <br>Python
     </td>
     <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas"/>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Pandas_mark.svg/960px-Pandas_mark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="48" height="48" alt="Pandas"/>
       <br>Pandas
     </td>
     <td align="center" width="120">
