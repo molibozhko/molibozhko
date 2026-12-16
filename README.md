@@ -61,9 +61,9 @@ I'm a Junior Data Analyst passionate about working with data, uncovering insight
 
 ### 📊 Projects
 My projects are available in the repositories below:
-- **Exploratory Data Analysis of Amazon Products** — Python (Pandas), Power BI
-- **A/B Testing of Digital Advertising Campaigns** — Python (Pandas), Statistical Analysis, Tableau
-- **Data Warehouse Project** — SSMS (SQL Server Management Studio)
+- **Exploratory Data Analysis of Amazon Products** - EDA of Amazon Products Project; Python (Pandas), Power BI.
+- **A/B Testing of Digital Advertising Campaigns** - A/B Testing of Digital Advertising Campaigns Project; Python (Pandas), Statistical Analysis, Tableau.
+- **Data Warehouse Project** - Data Warehouse and Analytics Project; SSMS (SQL Server Management Studio)
 
 ### 📫 Connect with Me
 
